@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173B35">
+  <meta
+    name="description"
+    content="CODEWORKSHOP adalah ruang belajar pemrograman melalui lokakarya praktis."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  >
+  <link
+    href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="css/style.css">
+  <script
+    src="https://code.jquery.com/jquery-3.7.1.min.js"
+    defer
+  ></script>
+  <script src="js/script.js" defer></script>
+  <title>Daftar Workshop — CODEWORKSHOP</title>
+</head>
+<body>
+  <div class="site-layout">
+    <aside class="site-rail" id="site-rail">
+      <a class="brand" href="index.html" aria-label="CODEWORKSHOP, halaman utama">
+        <span class="brand-symbol">CW<span>.</span></span>
+        <span class="brand-name">CODE<br>WORKSHOP</span>
+      </a>
+
+      <div class="rail-divider"></div>
+
+      <p class="rail-label">NAVIGASI</p>
+      <nav class="rail-nav" aria-label="Navigasi utama">
+        <a href="index.html" data-page="index.html">
+          <span class="nav-number">01</span>
+          <span>Beranda</span>
+        </a>
+        <a href="workshops.html" data-page="workshops.html">
+          <span class="nav-number">02</span>
+          <span>Daftar Workshop</span>
+        </a>
+        <a href="register.html" data-page="register.html">
+          <span class="nav-number">03</span>
+          <span>Pendaftaran</span>
+        </a>
+      </nav>
+
+      <div class="rail-bottom">
+        <span class="rail-label">STATUS PLATFORM</span>
+        <p class="platform-status">
+          <span class="status-dot"></span>
+           aktif
+        </p>
+        <div class="rail-divider"></div>
+        <span class="rail-year">2026—2027</span>
+      </div>
+    </aside>
+    <div class="page-column">
+      <header class="mobile-header">
+      <a class="mobile-brand" href="index.html">CODEWORKSHOP<span>.</span></a>
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-label="Buka navigasi"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+      <main>
+        <section class="page-masthead">
+          <div class="masthead-topline">
+            <span>02 / DIREKTORI KEGIATAN</span>
+            <span>PROGRAM PEMBELAJARAN 2027</span>
+          </div>
+          <span class="eyebrow">TEMUKAN TOPIK YANG SESUAI</span>
+          <h1>DAFTAR<br><em>WORKSHOP.</em></h1>
+          <p>
+            Pilih lokakarya berdasarkan bidang, tingkat kemampuan, mentor,
+            dan jadwal yang tersedia.
+          </p>
+        </section>
+
+        <section class="directory-section section-wrap">
+          <div class="directory-toolbar">
+            <div class="directory-search">
+              <label for="workshop-search">CARI WORKSHOP</label>
+              <input
+                id="workshop-search"
+                type="search"
+                placeholder="Ketik nama, bidang, atau mentor..."
+                autocomplete="off"
+              >
+            </div>
+            <div class="directory-level">
+              <label for="level-filter">TINGKAT KEMAMPUAN</label>
+              <select id="level-filter">
+                <option value="Semua">Semua tingkat</option>
+                <option value="Pemula">Pemula</option>
+                <option value="Menengah">Menengah</option>
+                <option value="Lanjutan">Lanjutan</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="category-filter" id="category-filters" aria-label="Filter kategori">
+            <button class="filter-button active" type="button" data-category="Semua">
+              Semua bidang
+            </button>
+            <button class="filter-button" type="button" data-category="Dasar HTML dan CSS">
+              HTML & CSS
+            </button>
+            <button class="filter-button" type="button" data-category="JavaScript">
+              JavaScript
+            </button>
+            <button class="filter-button" type="button" data-category="Pengembangan Front-End">
+              Front-End
+            </button>
+            <button class="filter-button" type="button" data-category="Pengembangan Back-End">
+              Back-End
+            </button>
+            <button class="filter-button" type="button" data-category="Python">
+              Python
+            </button>
+            <button class="filter-button" type="button" data-category="Desain UI/UX">
+              UI/UX
+            </button>
+            <button class="filter-button" type="button" data-category="Basis Data">
+              Basis Data
+            </button>
+            <button class="filter-button" type="button" data-category="Full-Stack">
+              Full-Stack
+            </button>
+          </div>
+
+          <div class="result-caption">
+            <span id="workshop-result-count">Memuat daftar workshop...</span>
+            <span>URUTAN BERDASARKAN TANGGAL KEGIATAN</span>
+          </div>
+
+          <div class="event-list" id="workshop-directory">
+            <p class="loading-row">Daftar workshop sedang disiapkan...</p>
+          </div>
+
+          <div class="empty-state hidden" id="no-workshops">
+            <span class="eyebrow">HASIL PENCARIAN / 000</span>
+            <h2>Workshop tidak ditemukan.</h2>
+            <p>Ubah kata kunci atau gunakan filter bidang yang lain.</p>
+            <button class="button button-dark" id="reset-workshop-filters" type="button">
+              ATUR ULANG FILTER
+            </button>
+          </div>
+        </section>
+
+        <section class="schedule-section" id="jadwal">
+          <div class="schedule-heading">
+            <div>
+              <span class="eyebrow">RANGKAIAN KEGIATAN / 004</span>
+              <h2>Susunan <em>acara.</em></h2>
+            </div>
+            <label class="schedule-picker" for="schedule-workshop">
+              PILIH WORKSHOP
+              <select id="schedule-workshop"></select>
+            </label>
+          </div>
+
+          <div class="schedule-caption">
+            <strong id="schedule-workshop-name">PILIH WORKSHOP</strong>
+            <span id="schedule-workshop-meta">INFORMASI JADWAL</span>
+          </div>
+
+          <div class="timeline" id="schedule-timeline">
+            <p class="loading-row">Memuat susunan acara...</p>
+          </div>
+
+          <p class="schedule-note">
+            Catatan: jadwal merupakan data simulasi untuk kebutuhan tugas UAS.
+            Peserta disarankan hadir 15 menit sebelum kegiatan dimulai.
+          </p>
+        </section>
+
+        <section class="closing-banner">
+          <div>
+            <span class="eyebrow">TEMUKAN KEGIATAN YANG TEPAT</span>
+            <h2>Pilih workshop.<br><em>Mulai berkarya.</em></h2>
+          </div>
+          <a class="button button-orange" href="register.html">
+            FORMULIR PENDAFTARAN <span aria-hidden="true">↗</span>
+          </a>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span>© 2027 CODEWORKSHOP</span>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>

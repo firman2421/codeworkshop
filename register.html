@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173B35">
+  <meta
+    name="description"
+    content="CODEWORKSHOP adalah ruang belajar pemrograman melalui lokakarya praktis."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  >
+  <link
+    href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="css/style.css">
+  <script
+    src="https://code.jquery.com/jquery-3.7.1.min.js"
+    defer
+  ></script>
+  <script src="js/script.js" defer></script>
+  <title>Pendaftaran — CODEWORKSHOP</title>
+</head>
+<body>
+  <div class="site-layout">
+    <aside class="site-rail" id="site-rail">
+      <a class="brand" href="index.html" aria-label="CODEWORKSHOP, halaman utama">
+        <span class="brand-symbol">CW<span>.</span></span>
+        <span class="brand-name">CODE<br>WORKSHOP</span>
+      </a>
+
+      <div class="rail-divider"></div>
+
+      <p class="rail-label">NAVIGASI</p>
+      <nav class="rail-nav" aria-label="Navigasi utama">
+        <a href="index.html" data-page="index.html">
+          <span class="nav-number">01</span>
+          <span>Beranda</span>
+        </a>
+        <a href="workshops.html" data-page="workshops.html">
+          <span class="nav-number">02</span>
+          <span>Daftar Workshop</span>
+        </a>
+        <a href="register.html" data-page="register.html">
+          <span class="nav-number">03</span>
+          <span>Pendaftaran</span>
+        </a>
+      </nav>
+
+      <div class="rail-bottom">
+        <span class="rail-label">STATUS PLATFORM</span>
+        <p class="platform-status">
+          <span class="status-dot"></span>
+           aktif
+        </p>
+        <div class="rail-divider"></div>
+        <span class="rail-year">2026—2027</span>
+      </div>
+    </aside>
+    <div class="page-column">
+      <header class="mobile-header">
+      <a class="mobile-brand" href="index.html">CODEWORKSHOP<span>.</span></a>
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-label="Buka navigasi"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+      <main>
+        <section class="page-masthead register-masthead">
+          <div class="masthead-topline">
+            <span>03 / FORMULIR PESERTA</span>
+            <span>PEMESANAN TIKET WORKSHOP</span>
+          </div>
+          <span class="eyebrow">AMANKAN TEMPAT BELAJARMU</span>
+          <h1>FORMULIR<br><em>PENDAFTARAN.</em></h1>
+          <p>
+            Lengkapi informasi peserta, tentukan workshop, lalu pilih jenis
+            tiket yang sesuai.
+          </p>
+        </section>
+
+        <section class="registration-section section-wrap">
+          <form id="registration-form" class="registration-layout" novalidate>
+            <div class="form-main">
+              <div class="form-section-heading">
+                <span class="form-section-number">01</span>
+                <div>
+                  <span class="eyebrow">INFORMASI PESERTA</span>
+                  <h2>Data <em>diri.</em></h2>
+                </div>
+              </div>
+
+              <div class="form-grid">
+                <div class="field-group">
+                  <label for="participant-name">NAMA LENGKAP <b>*</b></label>
+                  <input
+                    id="participant-name"
+                    name="name"
+                    type="text"
+                    placeholder="Masukkan nama lengkap"
+                    autocomplete="name"
+                  >
+                  <small class="field-error" id="name-error"></small>
+                </div>
+
+                <div class="field-group">
+                  <label for="participant-email">ALAMAT EMAIL <b>*</b></label>
+                  <input
+                    id="participant-email"
+                    name="email"
+                    type="email"
+                    placeholder="nama@email.com"
+                    autocomplete="email"
+                  >
+                  <small class="field-error" id="email-error"></small>
+                </div>
+
+                <div class="field-group">
+                  <label for="participant-phone">NOMOR WHATSAPP <b>*</b></label>
+                  <input
+                    id="participant-phone"
+                    name="phone"
+                    type="tel"
+                    placeholder="08xxxxxxxxxx"
+                    autocomplete="tel"
+                  >
+                  <small class="field-error" id="phone-error"></small>
+                </div>
+
+                <div class="field-group">
+                  <label for="participant-institution">ASAL KAMPUS / INSTANSI <b>*</b></label>
+                  <input
+                    id="participant-institution"
+                    name="institution"
+                    type="text"
+                    placeholder="Nama kampus atau instansi"
+                  >
+                  <small class="field-error" id="institution-error"></small>
+                </div>
+
+                <div class="field-group">
+                  <label for="participant-experience">TINGKAT PENGALAMAN <b>*</b></label>
+                  <select id="participant-experience" name="experience">
+                    <option value="">Pilih tingkat pengalaman</option>
+                    <option value="Pemula">Pemula</option>
+                    <option value="Menengah">Menengah</option>
+                    <option value="Lanjutan">Lanjutan</option>
+                  </select>
+                  <small class="field-error" id="experience-error"></small>
+                </div>
+
+                <div class="field-group">
+                  <label for="participant-workshop">PILIH WORKSHOP <b>*</b></label>
+                  <select id="participant-workshop" name="workshop">
+                    <option value="">Memuat daftar workshop...</option>
+                  </select>
+                  <small class="field-error" id="workshop-error"></small>
+                </div>
+              </div>
+
+              <div class="form-section-heading ticket-heading">
+                <span class="form-section-number">02</span>
+                <div>
+                  <span class="eyebrow">JENIS TIKET</span>
+                  <h2>Pilih <em>akses.</em></h2>
+                </div>
+              </div>
+
+              <div class="ticket-options">
+                <label class="ticket-option">
+                  <input type="radio" name="ticket-type" value="Reguler" checked>
+                  <span class="ticket-indicator"></span>
+                  <span class="ticket-description">
+                    <strong>Reguler</strong>
+                    <small>Akses workshop dan materi pembelajaran.</small>
+                  </span>
+                  <strong class="ticket-price" id="regular-price">—</strong>
+                </label>
+
+                <label class="ticket-option">
+                  <input type="radio" name="ticket-type" value="Mahasiswa">
+                  <span class="ticket-indicator"></span>
+                  <span class="ticket-description">
+                    <strong>Mahasiswa</strong>
+                    <small>Harga khusus untuk peserta berstatus mahasiswa.</small>
+                  </span>
+                  <strong class="ticket-price" id="student-price">—</strong>
+                </label>
+
+                <label class="ticket-option">
+                  <input type="radio" name="ticket-type" value="Premium">
+                  <span class="ticket-indicator"></span>
+                  <span class="ticket-description">
+                    <strong>Premium</strong>
+                    <small>Akses workshop, materi, dan sesi konsultasi mentor.</small>
+                  </span>
+                  <strong class="ticket-price" id="premium-price">—</strong>
+                </label>
+              </div>
+
+              <div class="form-grid form-grid-bottom">
+                <div class="field-group">
+                  <label for="ticket-quantity">JUMLAH TIKET</label>
+                  <input
+                    id="ticket-quantity"
+                    name="quantity"
+                    type="number"
+                    min="1"
+                    max="5"
+                    value="1"
+                  >
+                  <small class="field-hint" id="capacity-hint">
+                    Maksimal 5 tiket dalam satu pendaftaran.
+                  </small>
+                  <small class="field-error" id="quantity-error"></small>
+                </div>
+
+                <div class="field-group">
+                  <label for="payment-method">METODE PEMBAYARAN SIMULASI <b>*</b></label>
+                  <select id="payment-method" name="payment">
+                    <option value="">Pilih metode pembayaran</option>
+                    <option value="Transfer Bank">Transfer Bank</option>
+                    <option value="Dompet Digital">Dompet Digital</option>
+                    <option value="Tunai">Tunai</option>
+                  </select>
+                  <small class="field-error" id="payment-error"></small>
+                </div>
+              </div>
+
+              <div class="simulation-note">
+                <span>!</span>
+                <p>
+                  <strong>Informasi simulasi:</strong> pembayaran hanya untuk
+                  kebutuhan demonstrasi. Tidak ada uang yang ditagihkan.
+                  Data pendaftaran disimpan pada penyimpanan lokal browser.
+                </p>
+              </div>
+
+              <button class="button button-orange submit-button" type="submit">
+                SIMPAN PENDAFTARAN <span aria-hidden="true">↗</span>
+              </button>
+            </div>
+
+            <aside class="booking-summary" aria-labelledby="summary-title">
+              <div class="summary-top">
+                <span class="eyebrow">RINGKASAN PEMESANAN</span>
+                <span class="summary-symbol">CW / 01</span>
+              </div>
+              <div class="summary-ticket-art">
+                <span>CODEWORKSHOP</span>
+                <strong>AKSES<br>LAB.</strong>
+                <small>TIKET KEGIATAN / 2027</small>
+              </div>
+              <span class="summary-label">WORKSHOP PILIHAN</span>
+              <h2 id="summary-workshop-name">Pilih workshop</h2>
+              <p id="summary-workshop-description">
+                Informasi workshop akan ditampilkan setelah dipilih.
+              </p>
+              <div class="summary-rule"></div>
+              <div class="summary-row">
+                <span>JENIS TIKET</span>
+                <strong id="summary-ticket-type">Reguler</strong>
+              </div>
+              <div class="summary-row">
+                <span>HARGA PER TIKET</span>
+                <strong id="summary-unit-price">Rp0</strong>
+              </div>
+              <div class="summary-row">
+                <span>JUMLAH TIKET</span>
+                <strong id="summary-quantity">1</strong>
+              </div>
+              <div class="summary-total">
+                <span>PERKIRAAN TOTAL</span>
+                <strong id="summary-total">Rp0</strong>
+              </div>
+              <p class="summary-capacity" id="summary-capacity">
+                Pilih workshop untuk melihat ketersediaan kursi.
+              </p>
+            </aside>
+          </form>
+
+          <section
+            class="registration-success hidden"
+            id="registration-success"
+            aria-live="polite"
+          ></section>
+        </section>
+
+        <section class="history-section" id="riwayat">
+          <div class="history-heading">
+            <div>
+              <span class="eyebrow">DATA TERSIMPAN / 005</span>
+              <h2>Riwayat <em>pendaftaran.</em></h2>
+            </div>
+            <span class="history-local-label">PENYIMPANAN LOKAL BROWSER</span>
+          </div>
+
+          <div class="history-summary">
+            <div>
+              <span>JUMLAH PENDAFTARAN</span>
+              <strong id="history-count">000</strong>
+            </div>
+            <div>
+              <span>TIKET TERCATAT</span>
+              <strong id="history-tickets">000</strong>
+            </div>
+            <div>
+              <span>NILAI SIMULASI</span>
+              <strong id="history-value">Rp0</strong>
+            </div>
+          </div>
+
+          <div class="history-table-wrap" id="history-table-wrap">
+            <table class="history-table">
+              <thead>
+                <tr>
+                  <th>KODE / TANGGAL</th>
+                  <th>PESERTA</th>
+                  <th>WORKSHOP</th>
+                  <th>TIKET</th>
+                  <th>TOTAL</th>
+                  <th>STATUS</th>
+                </tr>
+              </thead>
+              <tbody id="registration-table-body"></tbody>
+            </table>
+          </div>
+
+          <div class="history-empty hidden" id="history-empty">
+            <span class="eyebrow">BELUM ADA DATA</span>
+            <h3>Riwayat pendaftaran<br>akan muncul di sini.</h3>
+          </div>
+          <p class="history-footnote">
+            Data hanya tersedia pada browser dan perangkat yang digunakan.
+            Menghapus data browser dapat menghilangkan riwayat ini.
+          </p>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span>© 2027 CODEWORKSHOP </span>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>

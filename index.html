@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173B35">
+  <meta
+    name="description"
+    content="CODEWORKSHOP adalah ruang belajar pemrograman melalui lokakarya praktis."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  >
+  <link
+    href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="css/style.css">
+  <script
+    src="https://code.jquery.com/jquery-3.7.1.min.js"
+    defer
+  ></script>
+  <script src="js/script.js" defer></script>
+  <title>CODEWORKSHOP — Beranda</title>
+</head>
+<body>
+  <div class="site-layout">
+    <aside class="site-rail" id="site-rail">
+      <a class="brand" href="index.html" aria-label="CODEWORKSHOP, halaman utama">
+        <span class="brand-symbol">CW<span>.</span></span>
+        <span class="brand-name">CODE<br>WORKSHOP</span>
+      </a>
+
+      <div class="rail-divider"></div>
+
+      <p class="rail-label">NAVIGASI</p>
+      <nav class="rail-nav" aria-label="Navigasi utama">
+        <a href="index.html" data-page="index.html">
+          <span class="nav-number">01</span>
+          <span>Beranda</span>
+        </a>
+        <a href="workshops.html" data-page="workshops.html">
+          <span class="nav-number">02</span>
+          <span>Daftar Workshop</span>
+        </a>
+        <a href="register.html" data-page="register.html">
+          <span class="nav-number">03</span>
+          <span>Pendaftaran</span>
+        </a>
+      </nav>
+
+      <div class="rail-bottom">
+        <span class="rail-label">STATUS PLATFORM</span>
+        <p class="platform-status">
+          <span class="status-dot"></span>
+           aktif
+        </p>
+        <div class="rail-divider"></div>
+      
+        <span class="rail-year">2026—2027</span>
+      </div>
+    </aside>
+    <div class="page-column">
+      <header class="mobile-header">
+      <a class="mobile-brand" href="index.html">CODEWORKSHOP<span>.</span></a>
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-label="Buka navigasi"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+      <main>
+        <section class="poster-section" aria-labelledby="poster-title">
+          <div class="poster-topline">
+            <span>FORUM BELAJAR TEKNOLOGI / 2027</span>
+            <span>EDISI 01 — TERBUKA UNTUK UMUM</span>
+          </div>
+
+          <div class="poster-main">
+            <div class="poster-kicker">
+              <span class="poster-kicker-mark"></span>
+              BELAJAR TEKNOLOGI DENGAN PRAKTIK LANGSUNG
+            </div>
+            <h1 id="poster-title">
+              KODEKAN<br>
+              <span>MASA DEPAN</span><b>.</b>
+            </h1>
+            <div class="poster-bottom">
+              <p>
+                Temukan cara baru untuk belajar pemrograman. Ikuti lokakarya
+                praktis, bertemu mentor, dan bangun karya digital pertamamu.
+              </p>
+              <a class="button button-orange" href="workshops.html">
+                JELAJAHI WORKSHOP <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <div class="poster-stamp" aria-label="Delapan lokakarya tersedia">
+              <span>PROGRAM</span>
+              <strong>08</strong>
+              <span>WORKSHOP</span>
+            </div>
+          </div>
+
+          <div class="poster-footer">
+            <span>16 JAN — 06 MAR 2027</span>
+            <span>PEMROGRAMAN / DESAIN / DATA</span>
+            <span>UNIVERSITAS PAMULANG · KAMPUS SERANG</span>
+          </div>
+        </section>
+
+        <section class="intro-band" aria-label="Pengantar platform">
+          <div>
+            <span class="eyebrow">TENTANG KEGIATAN / 001</span>
+            <h2>Belajar bukan hanya memahami.<br><em>Belajar berarti membuat.</em></h2>
+          </div>
+          <p>
+            CODEWORKSHOP menghadirkan rangkaian lokakarya pemrograman yang
+            dirancang untuk membantu peserta memahami konsep dan langsung
+            menerapkannya melalui latihan serta proyek sederhana.
+          </p>
+        </section>
+
+        <section class="home-program-section section-wrap">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">PETA PEMBELAJARAN / 002</span>
+              <h2>Pilih bidang<br>yang ingin <em>kamu kuasai.</em></h2>
+            </div>
+            <p>
+              Delapan topik pembelajaran disusun berdasarkan kebutuhan
+              pengembangan keterampilan digital.
+            </p>
+          </div>
+
+          <div class="program-grid">
+            <a
+              class="program-cell program-cell-dark"
+              href="workshops.html?category=Dasar%20HTML%20dan%20CSS"
+            >
+              <span class="program-index">01 / WEB</span>
+              <strong>Dasar HTML<br>dan CSS</strong>
+              <span class="program-arrow">↗</span>
+            </a>
+            <a class="program-cell program-cell-orange" href="workshops.html?category=JavaScript">
+              <span class="program-index">02 / LOGIKA</span>
+              <strong>JavaScript<br>Interaktif</strong>
+              <span class="program-arrow">↗</span>
+            </a>
+            <a
+              class="program-cell program-cell-mint"
+              href="workshops.html?category=Pengembangan%20Front-End"
+            >
+              <span class="program-index">03 / ANTARMUKA</span>
+              <strong>Pengembangan<br>Front-End</strong>
+              <span class="program-arrow">↗</span>
+            </a>
+            <a class="program-cell program-cell-outline" href="workshops.html?category=Python">
+              <span class="program-index">04 / OTOMASI</span>
+              <strong>Python<br>Programming</strong>
+              <span class="program-arrow">↗</span>
+            </a>
+          </div>
+        </section>
+
+        <section class="upcoming-section">
+          <div class="upcoming-heading">
+            <span class="eyebrow">KALENDER KEGIATAN / 003</span>
+            <h2>Agenda <em>terdekat.</em></h2>
+            <a class="text-link" href="workshops.html">LIHAT SEMUA WORKSHOP ↗</a>
+          </div>
+          <ol class="upcoming-list" id="upcoming-list">
+            <li class="loading-row">Memuat agenda kegiatan...</li>
+          </ol>
+        </section>
+
+        <section class="home-quote">
+          <span class="quote-mark">“</span>
+          <p>
+            Setiap baris kode adalah kesempatan untuk mengubah ide menjadi
+            sesuatu yang bisa digunakan.
+          </p>
+          <span class="quote-credit">PRINSIP CODEWORKSHOP / MULAI DARI HAL SEDERHANA</span>
+        </section>
+
+        <section class="closing-banner">
+          <div>
+            <span class="eyebrow">LANGKAH PERTAMA DIMULAI DI SINI</span>
+            <h2>Siap membuat<br><em>sesuatu yang baru?</em></h2>
+          </div>
+          <a class="button button-orange" href="register.html">
+            DAFTAR SEKARANG <span aria-hidden="true">↗</span>
+          </a>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span>© 2027 CODEWORKSHOP</span>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
